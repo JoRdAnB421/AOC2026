@@ -2,11 +2,11 @@
 Solutions for the AOC2026 calendar. The main.py script is used to run the part 1 and part 2 solutions for a given day and calculate the CPU time for each part individually and as a whole. In this README there is then a table which can be filled in to keep track of your times for each day. This repo is just designed for friendly competition with yourself in order to track how efficient your optimal solution is!
 
 ## Scoreboard
-Here we store the attempts for the {year} Advent of Code along with a leaderboard for the time taken to complete each day both in man hours and cpu hours.
+Here we store the attempts for the 2026 Advent of Code along with a leaderboard for the time taken to complete each day both in man hours and cpu hours.
 
 | Day | Time spent (hours) | Part 1 (secs) | Part 2 (secs) |Total CPU time (secs)| 
 |:----:|:----------:|:--------------:|:-----------:|:---------:|
-|Day 1|||||
+|Day 1|0.5|$5.24 \times 10^{-4}$|$5.65 \times 10^{-4}$|$10^{-3}$|
 |Day 2|||||
 |Day 3|||||
 |Day 4|||||
