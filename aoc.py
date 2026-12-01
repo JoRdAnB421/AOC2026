@@ -7,8 +7,8 @@ class aoc:
     def __init__(self, day, input_dir, delimiter=" ", repetition=10, file_ext="csv"):
         self.part = 0
         self.repetition = repetition
-        
-        # Setting the input path 
+
+        # Setting the input path
         data_path=input_dir
 
         t0 = time.time()
@@ -42,7 +42,13 @@ class aoc:
 
         self.part += 1
         self.time += mean_time
-        print(f"Part {self.part} answer: {answer} (in {mean_time:.5f} +- {variance**0.5:.1e}s)")
+        if mean_time > 1:
+            suffix = f"{mean_time:.3f} +- {variance ** 0.5:.3f} s)"
+        elif mean_time > 1e-3:
+            suffix = f"{mean_time * 1e3:.1f} +- {variance ** 0.5 * 1e3:.2f} ms)"
+        else:
+            suffix = f"{mean_time * 1e6:.1f} +- {variance ** 0.5 * 1e6:.2f} mus)"
+        print(f"Part {self.part} answer: {answer} (in {suffix}")
 
         if self.part == 2:
             print(f"----\nTotal time: {self.time:.3f}s")
