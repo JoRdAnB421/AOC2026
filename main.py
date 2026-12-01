@@ -7,7 +7,7 @@ def main():
     parser.add_argument("--extension", "-e", default="txt", help="Input file extension (default: txt)")
     parser.add_argument("--delimiter", "-d", default=None, help="Input delimiter (default: None)")
     parser.add_argument("--input_dir", "-i", default="test_inputs",  help="Directory for inputs, can switch between test and real input directories (default: test_inputs)")
-    parser.add_argument("--repetition", type=int, default=1)
+    parser.add_argument("--repetition", "-r", type=int, default=1)
 
     args = parser.parse_args()
     day = importlib.import_module(args.day)
