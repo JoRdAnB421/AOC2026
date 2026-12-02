@@ -6,8 +6,8 @@ Here we store the attempts for the 2026 Advent of Code along with a leaderboard 
 
 | Day | Time spent (hours) | Part 1 (secs) | Part 2 (secs) |Total CPU time (secs)| 
 |:----:|:----------:|:--------------:|:-----------:|:---------:|
-|Day 1|0.5|$(5.13 \pm 1.53)\times 10^{-4}$|$(5.65 \pm 0.68) \times 10^{-4}$|$10^{-3}$|
-|Day 2|||||
+|Day 1|0.5|$(5.13 \pm 1.53) \times 10^{-4}$|$(5.65 \pm 0.68) \times 10^{-4}$|$1.7 \times 10^{-3}$|
+|Day 2|0.5|$(8.01 \pm 1.99) \times 10^{-5}$|$(2.33 \pm 0.63) \times 10^{-4}$|$3.1 \times 10^{-4}$|
 |Day 3|||||
 |Day 4|||||
 |Day 5|||||
