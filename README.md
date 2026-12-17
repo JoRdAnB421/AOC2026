@@ -11,7 +11,7 @@ Here we store the attempts for the 2026 Advent of Code along with a leaderboard 
 |Day 3|1.5|$(1.62 \pm 0.08) \times 10^{-1}$|$(1.63 \pm 0.02)$|$1.8$|
 |Day 4|3|$(3.1 \pm 0.3) \times 10^{-3}$|$(2.1 \pm 0.03) \times 10^{-3}$|$5 \times 10^{-3}$|
 |Day 5|1.5|$(6.96 \pm 0.91) \times 10^{-4}$|$(3.17 \pm 0.18) \times 10^{-2}$|$3.2 \times 10^{-2}$|
-|Day 6|||||
+|Day 6|5|$(7.60 \pm 0.24) \times 10^{-3}$|$(1.25 \pm 0.04) \times 10^{-3}$|$2.0 \times 10^{-2}$|
 |Day 7|||||
 |Day 8|||||
 |Day 9|||||
